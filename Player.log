@@ -1,0 +1,1732 @@
+Mono path[0] = 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Managed'
+Mono config path = 'D:/SteamLibrary/steamapps/common/RimWorld/MonoBleedingEdge/etc'
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+Initialize engine version: 2022.3.35f1 (011206c7a712)
+[Subsystems] Discovering subsystems at path D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12115 MB
+    Driver:   32.0.15.8115
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.236 seconds
+- Finished resetting the current domain, in  0.002 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 0.934600 ms
+Command line arguments: -disable-compute-shaders -popupwindow
+RimWorld 1.6.4633 rev1261
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001C57B30F030.dll
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001C57B4EB530.dll
+[HugsLib] version 12.0.0
+[HugsLib] early-initializing AllowTool, BetterElectronics
+[AutoParking] Harmony patches have been applied successfully.
+[BuildFromStorage] Mod loaded successfully
+<color=cyan>[Dark.JobInBar]</color> JobInBar v1.6.9332.32895 initializing...
+[VanillaAchievementsExpanded] version 1.4.9334
+Project RimFactory Core 1.0.0.0 - Harmony patches successful
+Project Rimfactory - added Support for shared Nutrient Dispenser with RimFridge Updated
+Project Rimfactory - added Support for Fridge DSU Power using RimFridge
+Project Rimfactory - added Support for Research Tree (Continued) when using Lite Mode
+Project Rimfactory - Added Support for QualityBuilder
+Project Rimfactory - Added Support for Save Our Ship 2
+[Drafted AI] initialized.
+[Analyzer] Loaded version 1.6.0 rev 1
+[Analyzer] LabelsOnFloor
+Dubs Skylight 1.5.3114
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001C6C52263C0.dll
+Cannot call ItemFromXmlString with resolveCrossRefs=true while loading is already in progress (forgot to resolve or clear cross refs from previous loading?).
+Could not resolve cross-reference to Verse.ThingDef named SculptureLarge (wanter=limitToDefs)
+[HarvestAndHaul] Harmony patches applied.
+[MoveBase] Mod initialized.
+<color=cyan>Patched game for in-game wiki. Inspector button is enabled</color>
+<color=cyan>Finished loading in-game wiki mod: Version 16.0.1.0</color>
+[RimHUD v1.17.5] Initialized
+[MadSkills]: settings initialized, multiplier is 0, not tiered, daily XP threshold is 100000, saturated XP multiplier is 0.2, Great Memory trait is altered.
+[MadSkills]: settings initialized, multiplier is 0, not tiered, daily XP threshold is 100000, saturated XP multiplier is 0.2, Great Memory trait is altered.
+[MadSkills]: settings initialized, multiplier is 0, not tiered, daily XP threshold is 100000, saturated XP multiplier is 0.2, Great Memory trait is altered.
+<color=#66ffb5>[MeleeAnim]</color> Hello, world!
+Build date: 8/30/2025 10:22 AM
+Loaded assemblies (10):
+0BetterFloatMenu, Version=16.0.0.0, Culture=neutral, PublicKeyToken=null,
+0ColourPicker, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+AMRetextureSupport, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null,
+Meta.Numerics, Version=3.1.0.0, Culture=neutral, PublicKeyToken=67d25c65a6631347,
+ModRequestAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+ModRequestAPI.Models, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+Unity.Newtonsoft.Json, Version=7.0.0.0, Culture=neutral, PublicKeyToken=null,
+zAnimationMod, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+zz.AM.PerformanceOptimizerPatch, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null,
+AM.VehiclesPatch, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+<color=#66ffb5>[MeleeAnim]</color> Scanning 389 mods for animation data...
+<color=#66ffb5>[MeleeAnim]</color> Found 1 mod folders with animation data, total 69 loadable files.
+<color=#66ffb5>[MeleeAnim]</color> <color=#ffa8fc>[Perf.Opt]</color> Loaded Performance Optimizer patch!
+<color=#66ffb5>[MeleeAnim]</color> <color=#ffa8fc>[Perf.Opt]</color> Successfully patched and disabled buggy optimizations.
+<color=#66ffb5>[MeleeAnim]</color> <color=#ffa8fc>[Vehicle Framework Patch]</color> Loaded vehicle framework patch!
+LordKuper.Common: Initializing (v.1.6.2.3)...
+LordKuper.OutfitManager: Initializing (v.1.6.1.0)...
+LordKuper.OutfitManager: Applying JobGiver patch.
+1.6.9294 ::
+PocketSand Initialized
+<color=#00FF7F>[Positive Connections]</color>v1.5.5 dai mas fraagey
+LordKuper.OutfitManager: Applying JobGiver patch.
+LordKuper.OutfitManager: Applying JobGiver patch.
+LordKuper.OutfitManager: Applying JobGiver patch.
+<color=#b7ff1c>[RimForge-PP]</color> Hello, world!
+<color=#b7ff1c>[RimForge-PP]</color> Patched 3 methods:
+System.Collections.Generic.IEnumerable`1[Verse.IntVec3] CellsAdjacentCardinal(Verse.Thing),
+UnityEngine.Texture2D LoadTexture(RimWorld.IO.VirtualFile),
+Void RenderBrokenDownOverlay(Verse.Thing)
+[RealRuins][System]: Loaded RealRuins_Mod (no HugsLib)
+RimSaves NX rev27
+[Interaction Bubbles v4.2] Initialized
+[Romance on the Rim] Interaction Bubble compatibility patch applied.
+DubsMintMenus v1.3.1086
+Ugh You Got Me: Trying to patch MentalState_SocialFighting.ShouldStop.get.
+Ugh You Got Me: Patched MentalState_SocialFighting.ShouldStop.get.
+Ugh You Got Me: Trying to patch JobGiver_SocialFighting.TryGiveJob
+Ugh You Got Me: Patched JobGiver_SocialFighting.TryGiveJob.
+[Visible Raid Points] Loaded.
+Loaded What's That Mod.
+[Yayo's Animation] - Giddy-up! detected
+DropAndGo: patches successful
+[DSFI] Initialized
+Type SurvivalTools.RaceExemption is not a Def type or could not be found, in file (unknown). Context: <SurvivalTools.RaceExemption><defName>RPP_AIRobot_Hauler</defName><race>AIRobot_Hauler</race><all>true</all></SurvivalTools.RaceExemption>
+Could not resolve cross-reference: No Verse.SoundDef named Reload_Standard found to give to MVCF.Reloading.Comps.VerbCompProperties_Reloadable MVCF.Reloading.Comps.VerbCompProperties_Reloadable (using undefined sound instead)
+Could not resolve cross-reference: No Verse.SoundDef named Reload_Standard found to give to MVCF.Reloading.Comps.VerbCompProperties_Reloadable MVCF.Reloading.Comps.VerbCompProperties_Reloadable (using undefined sound instead)
+Could not resolve cross-reference: No RimWorld.TraitDef named HVT_Skybound found to give to Verse.TraitRequirement Verse.TraitRequirement
+Could not resolve cross-reference: No RimWorld.TraitDef named HVT_Earthborne found to give to Verse.TraitRequirement Verse.TraitRequirement
+Could not resolve cross-reference to RimWorld.TraitDef named HVT_Skybound (wanter=nullifyingTraits)
+Could not resolve cross-reference to RimWorld.TraitDef named HVT_Earthborne (wanter=nullifyingTraits)
+Could not resolve cross-reference to RimWorld.TraitDef named HVT_Earthborne (wanter=nullifyingTraits)
+[MadSkills]: changed behavior of Great Memory trait.
+Compressed TextureFormat RGB Compressed DXT1|BC1 requires a texture size that is a multiple of 4
+Exception loading UnityEngine.Texture2D from file.
+absFilePath: D:\SteamLibrary\steamapps\workshop\content\294100\2010945849\1.6\Textures\Motes\Hammer.dds
+Exception: UnityEngine.UnityException: Failed to create texture because of invalid parameters.
+[Ref F2C47643]
+  at UnityEngine.Texture2D.Internal_Create (UnityEngine.Texture2D mono, System.Int32 w, System.Int32 h, System.Int32 mipCount, UnityEngine.Experimental.Rendering.GraphicsFormat format, UnityEngine.TextureColorSpace colorSpace, UnityEngine.Experimental.Rendering.TextureCreationFlags flags, System.IntPtr nativeTex, System.String mipmapLimitGroupName) [0x00025] in <e422ced3d0f64bb29423e8338d57bc04>:0 
+UnityEngine.Texture2D..ctor(Int32 width, Int32 height, TextureFormat textureFormat, Int32 mipCount, Boolean linear, IntPtr nativeTex, Boolean createUninitialized, Boolean ignoreMipmapLimit, String mipmapLimitGroupName)
+UnityEngine.Texture2D..ctor(Int32 width, Int32 height, TextureFormat textureFormat, Int32 mipCount, Boolean linear, Boolean createUninitialized)
+  at Verse.ModDdsLoader.CreateTexture (RimWorld.IO.VirtualFile file, Verse.DdsHeader header, UnityEngine.TextureFormat format, System.Span`1[T] data) [0x00028] in <46372f5dadbf4af8939e608076251180>:0 
+  at Verse.ModDdsLoader.TryLoadDds (RimWorld.IO.VirtualFile file) [0x001be] in <46372f5dadbf4af8939e608076251180>:0 
+  at Verse.ModContentLoader`1[T].LoadTexture (RimWorld.IO.VirtualFile file) [0x00046] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX co.uk.epicguru.rimforgepoles: Boolean RimForge.Patches.Patch_ModContentLoaderTex2D_LoadTexture:Prefix(VirtualFile file, Texture2D& __result)
+  at Verse.ModContentLoader`1[T].LoadItem (RimWorld.IO.VirtualFile file) [0x00050] in <46372f5dadbf4af8939e608076251180>:0 
+<color=#b7ff1c>[RimForge-PP]</color> Texture D:\SteamLibrary\steamapps\workshop\content\294100\2507086460\Textures\RF\Buildings\PowerPoleCable.png was loaded with no mipmaps, bilinear.
+Mod RimPy Mod Manager Database did not load any content. Following load folders were used:
+  - D:\SteamLibrary\steamapps\workshop\content\294100\1847679158
+startIndex: 63
+endIndex: 75
+Start: newobj System.Void System.Text.StringBuilder::.ctor()
+End:callvirt virtual System.String System.Object::ToString() [Label14]
+Start: call static System.String System.String::Concat(System.String str0, System.String str1) [Label15]
+End:ldloc.0 NULL
+Quarry:: Total 5 quarryable terrain found, processed: Sandstone, Granite, Limestone, Slate, Marble
+Translation data for language English has 126 errors. Generate translation report for more info.
+[XML Extensions] Initialized 4 SettingsMenuDef(s) and found 909 unused key(s) from 10 mod(s)
+[XML Extensions] 4180 total patch operations run in 17485ms, 0 failed
+[XML Extensions] Emitted 4 mod class(es)
+KCSG has Created 6505 symbolDefs for vanilla and DLCs
+[A Petition For Provisions] Caching tech-level for things
+[A Petition For Provisions] Caching complete
+[BPC] Misc. Robots functionality integrated
+Fallback handler could not load library D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001C90E78B020.dll
+<color=#6a27c6>[Addie's Gunblade Arsenal]</color> Ready to blast!
+[SmashPhil.SmashTools] Applying compatibility patch for Jaxe.RimHUD. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for CaesarV6.DamageIndicators. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for Mlie.RailsAndRoadsOfTheRim. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for Woolstrand.RealRuins. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for Jaxe.RimHUD. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for Mlie.RoadsOfTheRim. Active: Yes
+[SmashPhil.VehicleFramework] Applying compatibility patch for VanillaExpanded.VCEF. Active: Yes
+[VehicleFramework] version 1.6.2144
+[BuildFromStorage] Harmony patches applied successfully
+<color=cyan>[Dark.JobInBar]</color> <color=orange>[COMPAT]</color> [LTO] Colony Groups [derekbickley.ltocolonygroupsfinal] detected.
+Colony Groups replaces the entire vanilla colonist bar, but it contains a compatibility patch for this mod, so they should work together fine.
+<color=cyan>[Dark.JobInBar]</color> <color=orange>[COMPAT]</color> Useful Marks [andromeda.usefulmarks] detected.
+That mod also adds labels to the colonist bar, recommended to disable them for one or both mods in their respective mod settings pages.
+<color=cyan>[Dark.JobInBar]</color> Running Harmony patches...
+<color=cyan>[Dark.JobInBar]</color> 10/10 Harmony patches successful.
+[CMColorCodedMoodBar] CMColorCodedMoodBar 1.6.4553.2 initialized
+[CMColorCodedMoodBar] Colony Groups Detected
+[CMColorCodedMoodBar] Colony Groups Patched
+[CMColorCodedMoodBar] Job In Bar Found
+Damage Indicators initialized.
+[DeviceStandby] turret is not standbyable
+[DeviceStandby] Project RimFactory Revived detected
+[DeviceStandby] Building PRF_FurnaceI is not powered
+[DeviceStandby] 100 buildings are standbyable
+[DeviceStandby] 60 buildings changed from tick Never to Rare
+[Door Clearance] Cache built with a size of 17
+[DragSelect] Applying patch for Trade UI Revised.
+EnhancedDevelopment.Embrasures.Patcher(): Starting.
+EnhancedDevelopment.Embrasures.ApplyPatchIfRequired: Skipping Applying Patch: Embrasures
+EnhancedDevelopment.Embrasures.Patcher(): Complete.
+Checking for Core
+ - BanditCamp
+Checking for Ideology
+ - AncientComplex
+Checking for Biotech
+ - AncientComplex_Mechanitor
+Checking for Ancient mining industry
+ - AbandonedMine_Site
+ - MineralScreeningStation_Site
+ - AbandonedPlasteelMineSite_Site
+ - AbandonedUraniumMiningSite_Site
+ - AbandonedSteelMineSite_Site
+ - AncientOpenPitMiningSite_Site
+ - AncientTunnelRuins_Site
+(Endling) Vanilla relationship generator patched.
+[TrueTerrainColors v1.12.22] Loaded cached true colors for 780 terrain defs from file.
+[Hauts' Framework] active.
+[Hauts' Added Traits] active.
+[Andromeda|PawnQuickInfo] Vanilla skills expanded compatibility enabled
+[Andromeda|PawnQuickInfo] LTOColonyGroups compatibility enabled
+PickUpAndHaul v1.1.2¼ welcomes you to RimWorld with pointless logspam.
+[NamingWordBanks] Adjectives: 1000, Colors: 100, Events: 500, Emotions: 500, Relations: 11, Creatures: 100, Titles: 300
+checking WorkGiver_DoBill.StartOrResumeBillJob for other harmony patches
+could not find original method through ReflectedType or TypeByName(WorkGiver_DoBill), continuing
+checking Pawn_JobTracker.TryFindAndStartJob for other harmony patches
+could not find original method through ReflectedType or TypeByName(Pawn_JobTracker), continuing
+checking Pawn.TickRare for other harmony patches
+TKS_PriorityTreatment: Patching finished
+SOS2 SteamV2.8.14 active
+Locks: Doors expanded not found 
+Locks: SoS2 patched
+Locks version: 3.1.2 loaded.
+Enabled Prison Labor v1.6.3
+[PL] Quarry patched
+[PL] ColonyGroups patched
+QualityBuilder: JobDefOf.Deconstruct driverClass = JobDriver_Deconstruct
+[RealRuins][System]: RealRuins started patching at 1/9/2026 2:46:47 PM
+PostOpen is patchable.
+[RealRuins][System]: RealRuins performing manual patching optional mods at 1/9/2026 2:46:47 PM
+[RealRuins][System]: RealRuins finished patching at 1/9/2026 2:46:47 PM (65.8182 msec)
+[RelevantStatsInDescription]: Skipping dps-calculation of Mortar as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Foam turret as its projectile does not cause damage to health
+[RelevantStatsInDescription]: Skipping dps-calculation of Infantry mortar as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Hexagonal mortar launcher as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Howitzer as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Field cannon as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Torpedo launcher as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Torpedo launcher (2) as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Torpedo launcher (6) as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of Spinal barrel: psychic flayer as its projectile does not cause damage to health
+[RelevantStatsInDescription]: Skipping dps-calculation of Cannon as it has no default projectile defined
+[RelevantStatsInDescription]: Skipping dps-calculation of EMP lobber turret as its projectile does not cause damage to health
+(Research Tab Colors) Transpiler injected.
+[ResearchTree]: 	redundant prerequisites for Euler's identity: Electricity. Removing.
+[ResearchTree]: 	redundant prerequisites for Shuttle: Starflight basics. Removing.
+[ResearchTree]: 	redundant prerequisites for Omni-robotics: Robotics:
+Fundamentals. Removing.
+[ResearchTree]: 	redundant prerequisites for Ship computer core: Starflight basics. Removing.
+[ResearchTree]: 	redundant prerequisites for Sapient holodeck: Multi-analyzer. Removing.
+Patched: 10
+[TradeHelper] Loaded.
+[UseThisInstead]: Found 0 replacements
+War Crimes Expanded 2 loaded!
+LordKuper.OutfitManager: Applying JobGiver patch.
+[Map Preview v1.12.22] Detected potential conflict: The mod "Save Our Ship 2" (ShipInteriorMod2) adds a destructive patch that will likely override or break some functionality of Map Preview.
+Patch method: static System.Boolean SaveOurShip2.GenerateSpaceMapInstead::Prefix()
+Target method: static Verse.Map Verse.MapGenerator::GenerateMap(Verse.IntVec3 mapSize, RimWorld.Planet.MapParent parent, Verse.MapGeneratorDef mapGenerator, System.Collections.Generic.IEnumerable`1<Verse.GenStepWithParams> extraGenStepDefs, System.Action`1<Verse.Map> extraInitBeforeContentGen, System.Boolean isPocketMap, System.Boolean stepDebugger)
+[Geological Landforms v1.7.11] Found landform data in the following mods: Geological Landforms
+[Geological Landforms v1.7.11] Loaded 44 landforms of which 0 are edited and 0 are custom.
+[WorldTechLevel v1.1.6] Filters initialized.
+[LunarFramework v1.1.16] Processed 10 Harmony patches in 7029 ms.
+Type FactionDialogFor probably needs a StaticConstructorOnStartup attribute, because it has a field insultTex of type Texture2D. All assets must be loaded in the main thread.
+Type AnimRenderer probably needs a StaticConstructorOnStartup attribute, because it has a field DefaultCutout of type Material. All assets must be loaded in the main thread.
+Type VideoPlayerUtil probably needs a StaticConstructorOnStartup attribute, because it has a field go of type GameObject. All assets must be loaded in the main thread.
+Type BGRenderer probably needs a StaticConstructorOnStartup attribute, because it has a field layers of type Texture2D[]. All assets must be loaded in the main thread.
+Type Dialog_AnimationDebugger probably needs a StaticConstructorOnStartup attribute, because it has a field mpb of type MaterialPropertyBlock. All assets must be loaded in the main thread.
+Type GrabUtility probably needs a StaticConstructorOnStartup attribute, because it has a field mpb of type MaterialPropertyBlock. All assets must be loaded in the main thread.
+Type GrappleFlyer probably needs a StaticConstructorOnStartup attribute, because it has a field mpb of type MaterialPropertyBlock. All assets must be loaded in the main thread.
+Type Building_DuelSpot probably needs a StaticConstructorOnStartup attribute, because it has a field invisible of type Graphic. All assets must be loaded in the main thread.
+Unloading 5 Unused Serialized files (Serialized files now loaded: 15)
+MVCF successfully applied 60 patches
+[ShipInteriorMod2] Patches on methods annotated as Obsolete were detected by HugsLib: RimWorld.RoyalTitlePermitWorker.AidDisabled
+OnLevelWasLoaded was found on ModInitializerComponent
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+Unloading 549 unused Assets to reduce memory usage. Loaded Objects now: 68460.
+Total: 1102.925200 ms (FindLiveObjects: 6.435000 ms CreateObjectMapping: 7.536000 ms MarkObjects: 1087.475600 ms  DeleteObjects: 1.478400 ms)
+
+CharacterEditor v1.6.3 initializing...
+updating labels for english...
+loading pawn slot content from file...
+character editor instance created
+checking editor settings...
+bodysizes genes are active
+CharacterEditor v1.6.3 ...done
+[AllowTool] Applied compatibility patch for "Pick Up And Haul"
+Curl error 42: Callback aborted
+<color=#66ffb5>[MeleeAnim]</color> Potential patch conflicts (17):
+<color=#66ffb5>[MeleeAnim]</color> 
+static System.Void Verse.PawnRenderUtility::DrawEquipmentAiming(Verse.Thing eq, UnityEngine.Vector3 drawLoc, System.Single aimAngle)
+Prefixes:
+  [OskarPotocki.VEF] Prefix
+  [OskarPotocki.VEF] Prefix
+  [OskarPotocki.VEF] DrawEquipmentAimingPrefix
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+Verse.PreRenderResults Verse.PawnRenderer::ParallelGetPreRenderResults(UnityEngine.Vector3 drawLoc, System.Nullable`1<Verse.Rot4> rotOverride, System.Boolean neverAimWeapon, System.Boolean disableCache)
+Prefixes:
+  [OskarPotocki.VEF] Prefix
+  [SmashPhil.VehicleFramework] DisableCachingPawnOverlays
+  [com.yayo.yayoAni] Prefix
+Transpilers:
+  [com.yayo.yayoAni] Transpiler
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+
+System.Void Verse.PawnRenderer::RenderPawnAt(UnityEngine.Vector3 drawLoc, System.Nullable`1<Verse.Rot4> rotOverride, System.Boolean neverAimWeapon)
+Prefixes:
+  [com.otters.rimworld.mod.Tents] Prefix
+  [co.uk.epicguru.meleeanimation] Prefix
+  [VREAndroidsMod] Prefix
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+  [VREAndroidsMod] Postfix
+  [Rimworld.Alite.EBSG.main] RenderPawnAtPostfix
+
+static System.Collections.Generic.List`1<Verse.FloatMenuOption> RimWorld.FloatMenuMakerMap::GetOptions(System.Collections.Generic.List`1<Verse.Pawn> selectedPawns, UnityEngine.Vector3 clickPos, RimWorld.FloatMenuContext& context)
+Prefixes:
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+  [ShipInteriorMod2] Postfix
+
+static System.Void Verse.PawnGenerator::GenerateGearFor(Verse.Pawn pawn, Verse.PawnGenerationRequest request)
+Prefixes:
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+  [Mlie.YayosCombat3] Postfix
+  [WorldTechLevel.Filters] GenerateGearFor_Postfix
+
+virtual System.Boolean RimWorld.Verb_MeleeAttack::TryCastShot()
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+  [SimsTraitsMod] Prefix
+Transpilers:
+Postfixes:
+  [XeoNovaDan.ProfitableWeapons] Postfix_TryCastShot
+  [SimsTraitsMod] Postfix
+<color=#66ffb5>[MeleeAnim]</color> Full patch list:
+<color=#66ffb5>[MeleeAnim]</color> 
+static System.Void Verse.PawnRenderUtility::DrawEquipmentAiming(Verse.Thing eq, UnityEngine.Vector3 drawLoc, System.Single aimAngle)
+Prefixes:
+  [OskarPotocki.VEF] Prefix
+  [OskarPotocki.VEF] Prefix
+  [OskarPotocki.VEF] DrawEquipmentAimingPrefix
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+Verse.PreRenderResults Verse.PawnRenderer::ParallelGetPreRenderResults(UnityEngine.Vector3 drawLoc, System.Nullable`1<Verse.Rot4> rotOverride, System.Boolean neverAimWeapon, System.Boolean disableCache)
+Prefixes:
+  [OskarPotocki.VEF] Prefix
+  [SmashPhil.VehicleFramework] DisableCachingPawnOverlays
+  [com.yayo.yayoAni] Prefix
+Transpilers:
+  [com.yayo.yayoAni] Transpiler
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+
+System.Void Verse.PawnRenderer::RenderPawnAt(UnityEngine.Vector3 drawLoc, System.Nullable`1<Verse.Rot4> rotOverride, System.Boolean neverAimWeapon)
+Prefixes:
+  [com.otters.rimworld.mod.Tents] Prefix
+  [co.uk.epicguru.meleeanimation] Prefix
+  [VREAndroidsMod] Prefix
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+  [VREAndroidsMod] Postfix
+  [Rimworld.Alite.EBSG.main] RenderPawnAtPostfix
+
+System.Void RimWorld.Building_ProximityDetector::RunDetection()
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+
+static System.Collections.Generic.List`1<Verse.FloatMenuOption> RimWorld.FloatMenuMakerMap::GetOptions(System.Collections.Generic.List`1<Verse.Pawn> selectedPawns, UnityEngine.Vector3 clickPos, RimWorld.FloatMenuContext& context)
+Prefixes:
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+  [ShipInteriorMod2] Postfix
+
+System.Boolean Verse.HediffSet::get_HasHead()
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+static System.Boolean RimWorld.InvisibilityUtility::IsPsychologicallyInvisible(Verse.Pawn pawn)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+static System.Void Verse.PawnGenerator::GenerateGearFor(Verse.Pawn pawn, Verse.PawnGenerationRequest request)
+Prefixes:
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+  [Mlie.YayosCombat3] Postfix
+  [WorldTechLevel.Filters] GenerateGearFor_Postfix
+
+System.Void Verse.PawnRenderer::DrawShadowInternal(UnityEngine.Vector3 drawLoc)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+System.Void Verse.PawnRenderer::ParallelPreRenderPawnAt(UnityEngine.Vector3 drawLoc, System.Nullable`1<Verse.Rot4> rotOverride, System.Boolean neverAimWeapon)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+System.Void Verse.PawnRenderTree::ParallelPreDraw(Verse.PawnDrawParms parms)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+  [co.uk.epicguru.meleeanimation] Postfix
+
+static Verse.Pawn RimWorld.PawnUtility::PawnBlockingPathAt(Verse.IntVec3 c, Verse.Pawn forPawn, System.Boolean actAsIfHadCollideWithPawnsJob, System.Boolean collideOnlyWithStandingPawns, System.Boolean forPathFinder, System.Boolean useId)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+System.Void RimWorld.Pawn_ApparelTracker::Notify_ApparelChanged()
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+virtual System.Void Verse.Pawn::DrawGUIOverlay()
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+System.Void Verse.Pawn_DrawTracker::Notify_MeleeAttackOn(Verse.Thing Target)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+Verse.BattleLogEntry_MeleeCombat RimWorld.Verb_MeleeAttack::CreateCombatLog(System.Func`2<Verse.ManeuverDef, Verse.RulePackDef> rulePackGetter, System.Boolean alwaysShow)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+virtual System.Boolean RimWorld.Verb_MeleeAttack::TryCastShot()
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+  [SimsTraitsMod] Prefix
+Transpilers:
+Postfixes:
+  [XeoNovaDan.ProfitableWeapons] Postfix_TryCastShot
+  [SimsTraitsMod] Postfix
+
+virtual System.Void PerformanceOptimizer.Optimization_PawnUtility_IsInvisible::DoPatches()
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+
+virtual System.Void PerformanceOptimizer.Optimization_RefreshRate::DrawSettings(Verse.Listing_Standard section)
+Prefixes:
+  [co.uk.epicguru.meleeanimation] Prefix
+Transpilers:
+Postfixes:
+<color=#66ffb5>[MeleeAnim]</color> PreCached all retexture info in 617.4ms
+<color=#66ffb5>[MeleeAnim]</color> Loaded tweak data for 66 weapons.
+<color=#66ffb5>[MeleeAnim]</color> det.halffoot 'Det's Xenotypes - Half-foot' has 1 missing weapon tweak data.
+<color=#66ffb5>[MeleeAnim]</color> det.keshig 'Det's Xenotypes - Keshig' has 3 missing weapon tweak data.
+<color=#66ffb5>[MeleeAnim]</color> rimsenal.harana 'Rimsenal Xenotype Pack - Harana' has 1 missing weapon tweak data.
+<color=#66ffb5>[MeleeAnim]</color> zal.survivaltools 'Survival Tools (Continued)' has 8 missing weapon tweak data.
+<color=#66ffb5>[MeleeAnim]</color> vanillaquestsexpanded.cryptoforge 'Vanilla Quests Expanded - Cryptoforge' has 1 missing weapon tweak data.
+<color=#66ffb5>[MeleeAnim]</color> Skipping reporting of missing mod/weapons because user opted out or the feature is disabled by the developer.
+<color=#66ffb5>[MeleeAnim]</color> Successfully patched VBE with custom background renderer.
+<color=#66ffb5>[MeleeAnim]</color> Patched 3 classes that directly inherit from Verb_MeleeAttack in 279.3 ms to detect hits:
+RimWorld.Verb_MeleeApplyHediff from Assembly-CSharp
+RimWorld.Verb_MeleeAttackDamage from Assembly-CSharp
+Fortified.Verb_MeleeSweep from Fortified
+<color=#66ffb5>[MeleeAnim]</color> Found 9 items of clothing that cover hands, took 1.37 ms:
+Apparel_SpaceSuitBody (EVA suit),
+Apparel_SpaceSuitBodyChild (Kid EVA suit),
+Apparel_SpaceSuitBodyHeavy (Heavy EVA suit),
+RotR_LongingRing (Longing ring),
+RotR_StardustBracelet (Stardust bracelet),
+VAE_Handwear_Gloves (Gloves),
+VAE_Handwear_PlateGloves (Plate gloves),
+VAE_Handwear_MarineGloves (Marine gloves),
+VAE_Apparel_Shield_Riot (Riot shield)
+  --> [What's That Mod] Took 0.34 seconds to scan all patches. <--
+What's That Mod: Wrote to 11236 mod descriptions, 139 patched defs resolved.
+What's That Mod took 368 milliseconds to generate all def descriptions.
+[HugsLib] initializing RunAndGun
+[RealRuins][System]: RealRuins Startup hook triggered
+[OgreStack]: Modify Stack Sizes Complete
+[ShowModUpdates]: Found latest save, Evonar (Permadeath).rws
+CE is trying to create default parameter lists ...
+creating default parameter list for genes...
+[ShowModUpdates]: Last save writetime, 1/9/2026 12:21:41 PM
+[ShowModUpdates]: Found 2 mod-updates since save was made at 1/9/2026 12:21 PM
+No Version Warning
+Euglena Framework (Continued)
+1163 default entities for genes created
+creating default parameter list for objects...
+4715 default entities for objects created
+creating default parameter list for turrets...
+75 default entities for turrets created
+...lists created
+CE is trying to apply modified parameters...
+no modifications for genes
+VWE_MeleeWeapon_Shovel modification loaded
+Apparel_AssaultArmorH modification loaded
+Apparel_AssaultArmor modification loaded
+JI_Ormbane modification loaded
+Apparel_CollarShirt modification loaded
+Apparel_Pants modification loaded
+VAE_Footwear_Boots modification loaded
+GD_Sabertooth modification loaded
+VAE_Apparel_HeavyMarineArmor modification loaded
+BionicEarAnimal modification loaded
+Gun_SmartAssaultRifle modification loaded
+Gun_RSBattleRifle modification loaded
+no modifications for lifestages
+...done
+[ShowMeYourHands]: Defined hand definitions of 301 weapons
+Starting patches: 1266 - 1/9/2026 2:48:17 PM
+Finished transpiling 1265 methods - 1/9/2026 2:48:28 PM
+[HugsLib] Quickstarter generating map with scenario: Crashlanded
+[WorldTechLevel v1.1.6] Current world tech level is Unrestricted.
+[WorldTechLevel v1.1.6] Player faction tech level from scenario is Industrial.
+[WorldTechLevel v1.1.6] ThingDef database was modified, re-initializing tech levels.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+Unloading 3 Unused Serialized files (Serialized files now loaded: 16)
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 1.616000 ms
+[YayoCombat] Applying Def patches.
+Unloading 323 unused Assets to reduce memory usage. Loaded Objects now: 68765.
+Total: 1100.436300 ms (FindLiveObjects: 6.082800 ms CreateObjectMapping: 6.535700 ms MarkObjects: 1087.216700 ms  DeleteObjects: 0.600800 ms)
+
+QualityBuilder added property to '429' things
+Initializing new game with mods:
+  - brrainz.harmony
+  - Ludeon.RimWorld
+  - Ludeon.RimWorld.Royalty
+  - Ludeon.RimWorld.Ideology
+  - Ludeon.RimWorld.Biotech
+  - vanillaexpanded.backgrounds
+  - UnlimitedHugs.HugsLib
+  - imranfish.xmlextensions
+  - vat.epoeforked
+  - adaptive.storage.framework
+  - OskarPotocki.VanillaFactionsExpanded.Core
+  - VanillaExpanded.VAERoy
+  - SamBucher.ADogSaidAnimalProsthetics2
+  - Mlie.APetitionForProvisions
+  - seekiworksmod.no17
+  - VouLT.BetterPawnControl
+  - brrainz.achtung
+  - addie.gunbladearsenal
+  - UnlimitedHugs.AllowTool
+  - seekiworksmod.no16
+  - SmashPhil.VehicleFramework
+  - OskarPotocki.VanillaVehiclesExpanded
+  - sarg.alphavehiclesneolithic
+  - XMB.AncientMiningIndustry.MO
+  - Inglix.ApparelTaintedOnCorpseRot
+  - khamenman.armorracks
+  - mjcg.AutoAbility
+  - rabiosus.AutoConduit
+  - automatic.autolinks
+  - Scorpio.AutoToolSwitcher
+  - Defi.AutoCutBlight
+  - ben.automaticnightowl
+  - rabiosus.vfautoparking
+  - ben.automaticslaveoutfit
+  - Meltup.BeautifulOutdoors
+  - InertialMage.BeautyStatMod
+  - AdamBucior.BetterElectronics
+  - nephlite.advexplosions
+  - GwinnBleidd.MothballedAndDeadPawns
+  - ganja.BetterLinkableColors
+  - coldcrow.betterorbitaltraders
+  - Aelanna.BetterPyromania
+  - wastelandr.BetterRoads
+  - coldcrow.bettertradableitems
+  - JM.betterTraders
+  - automatic.bionicicons
+  - Fuu.BloodAnimations
+  - Defi.Blueprints.fork
+  - Memegoddess.BuildFromInventory
+  - buildfromstorage.programmerlily.com
+  - Dark.JobInBar
+  - DerekBickley.LTOColonyGroupsFinal
+  - CrashM.ColorCodedMoodBar.11
+  - quiteunhappy.CORPSEPIT
+  - Aoba.Tent
+  - Syrus.CaravanMoodBuff
+  - void.charactereditor
+  - Neronix17.Retexture.CharacterEditor
+  - seekiworksmod.no12
+  - ilyvion.laboratory
+  - ilyvion.colonymanagerredux
+  - tiagocc0.ColorblindMinerals
+  - kikohi.ColoredDeepResources
+  - PeteTimesSix.CompactHediffs
+  - dgacr.corpsetochemfuel
+  - jelly.craftsmanship
+  - DimonSever000.FactionLanguages
+  - CaesarV6.DamageIndicators
+  - Mlie.DefensiveMoats
+  - Merthsoft.DesignatorShapes
+  - det.avaloi
+  - EBSG.Framework
+  - det.brawnum
+  - det.buzzers
+  - det.halffoot
+  - det.keshig
+  - det.stoneborn
+  - det.venators
+  - vanillaexpanded.achievements
+  - spdskatr.projectrimfactory
+  - cedaro.DeviceStandby
+  - gguake.ai.dsfi
+  - Owlchemist.DoorClearance
+  - dracoix.doormat.r12a
+  - com.JimmSlimm.DraftedAI
+  - telardo.DragSelect
+  - Dubwise.DubsPaintShop
+  - avilmask.CommonSense
+  - Dubwise.DubsBreakMod
+  - Dubwise.DubsCentralHeating
+  - dubwise.dubsmintminimap
+  - Dubwise.DubsPerformanceAnalyzer.steam
+  - Dubwise.DubsSkylights
+  - zeracronius.dynamictradeinterface
+  - Ganja.ED.Embrasures
+  - Ghastly.EchoesOfTheRim
+  - EdB.PrepareCarefully
+  - GonDragon.ElectricGrid
+  - Aelanna.Endling
+  - ICC.EOV.FLAK
+  - zylle.ExtraAlerts
+  - Owlchemist.SmartFarming
+  - ilyvion.FarmingHysteresis
+  - bodlosh.FloraTab
+  - seekiworksmod.no18
+  - AOBA.Framework
+  - VanillaExpanded.VFEArchitect
+  - Aoba.Fortress.Industrial
+  - m00nl1ght.GeologicalLandforms
+  - Albion.GoExplore
+  - avilmask.GrazingLands
+  - TheOcean.Grudges
+  - laredson.harvestandhaul
+  - Smuffle.HarvestOrgansPostMortem
+  - jkluch.HaulToStack
+  - kikohi.BetterGroundPenetratingScanner
+  - Adaptive.PrimitiveStorage
+  - VanillaExpanded.VPsycastsE
+  - VanillaExpanded.VPE.Puppeteer
+  - Hautarche.HautsFramework
+  - vanillaracesexpanded.highmate
+  - Hautarche.HautsTraits
+  - Syrus.HMSChoice
+  - IwoRosiak.Holsters
+  - erdelf.MinifyEverything
+  - NotooShabby.HomeMover
+  - Adamas.Hospital
+  - aRandomKiwi.HuntForMe
+  - HaiLuan.IWBB
+  - co.uk.epicguru.ingamewiki
+  - Aoba.Fortress.Industrial.Concrete
+  - Haecriver.InjuredCarry
+  - falconne.LabelsOnFloor
+  - Keshash.LayeredWallDestruction
+  - Krafs.LevelUp
+  - Samael.LivestockTraders
+  - m00nl1ght.UnofficialUpdates.HugsLogPublisher
+  - Jaxe.RimHUD
+  - vanillaexpanded.skills
+  - ratys.madskills
+  - m00nl1ght.MapPreview
+  - Memegoddess.MealsOnWheels
+  - Pribovich.MemorialStele
+  - mario1.3patch.metaldontburn
+  - GSP.MetalsTrader1.6
+  - Mlie.ModManager
+  - Superniquito.ModOptionsSort
+  - Mlie.MoreFactionInteraction
+  - CN.morereasonablemortars
+  - Versengt.MoreTradeShips
+  - MasterPNJ.MultiDoctor
+  - kenzej.multiconstruction
+  - kenzej.multihunter
+  - kenzej.multitending
+  - RadZerp.naturalPaths
+  - Andromeda.NiceBillTab
+  - Taranchuk.PerformanceOptimizer
+  - co.uk.epicguru.meleeanimation
+  - Mlie.ShowMeYourHands
+  - Andromeda.NiceHands
+  - Andromeda.NiceHealthTab
+  - Doug.NoJobAuthors
+  - dvs.NoRandomRelations
+  - Mlie.NoVersionWarning
+  - Andromeda.NoMoreWeaponsBloat
+  - Ogre.OgreStack
+  - LordKuper.Common
+  - LordKuper.OutfitManager
+  - OskarPotocki.VFE.Empire
+  - VanillaExpanded.VTEXE
+  - Neronix17.Outland.Terrain
+  - Andromeda.PackableContainers
+  - Tied.ParkaRetex
+  - llunak.PathfindingAvoidance
+  - Andromeda.PawnQuickInfo
+  - fed1sPlay.PawnTargetFix
+  - Haplo.Miscellaneous.Robots
+  - Mehni.PickUpAndHaul
+  - telardo.PipetteTool
+  - usagirei.pocketsand
+  - cem.PositiveConnections
+  - Side1iner.PossessionsPlus
+  - erdelf.PowerIndicators
+  - co.uk.epicguru.rimforgepoles
+  - Mlie.PredatorHuntAlert
+  - tk421storm.PriorityTreatmentRessurected
+  - VanillaExpanded.VEE
+  - OskarPotocki.VanillaVehiclesExpandedTier3
+  - kentington.saveourship2
+  - avius.locks
+  - Ogliss.TheWhiteCrayon.Quarry
+  - avius.prisonlabor
+  - erdelf.PrisonerRansom
+  - Mlie.PrisonersDontHaveKeys
+  - Aranmaho.PRF.Retexture
+  - DawnsGlow.qualcolor
+  - hatti.qualitybuilder
+  - SirRolin.QuestsGivesGoodwill
+  - Sandy.RPGStyleInventory.avilmask.Revamped
+  - ratys.rtfuse
+  - ratys.rtsolarflareshield
+  - RX97.Medieval.Cart.Cammel
+  - aRandomKiwi.RaidsForMe
+  - Mlie.RailsAndRoadsOfTheRim
+  - Woolstrand.RealRuins
+  - Lucifer.RealisticRooms
+  - Side1iner.RelationshipGenerationPlus
+  - Mlie.RelevantStatsInDescription
+  - Memegoddess.ReplaceStuff
+  - Aelanna.ResearchTabColors
+  - Mlie.ResearchTree
+  - avilmask.ResearchWhatever
+  - Cabbage.RimCities
+  - rimfridge.kv.rw
+  - rupal.rimpymodmanagerdatabase
+  - aRandomKiwi.RimSaves
+  - Dubwise.Rimefeller
+  - rimsenal.EVP
+  - rimsenal.core
+  - rimsenal.hair
+  - rimsenal.security
+  - rimsenal.storyteller
+  - rimsenal.federation
+  - rimsenal.feral
+  - Rimsenal.Spacer
+  - Bonible.rimsenalfactions
+  - rimsenal.Murica
+  - rimsenal.Sophian
+  - rimsenal.Techist
+  - rimsenal.Urb
+  - Rimsenal.Harana
+  - River.Tribal.Shoes
+  - Mlie.RoadsOfTheRim
+  - Jaxe.Bubbles
+  - telardo.RomanceOnTheRim
+  - roolo.RunAndGun.kotobike
+  - MemeGoddess.RunAndGun
+  - nimrag.scenariosearchbar
+  - zal.sensibleaiming
+  - BP.ShowBuildableMaterialCount
+  - Mlie.ShowModUpdates
+  - Stokes.simplehoodcape
+  - Atlas.SimpleFX.Vapor.Revaporized
+  - ray1203.SimpleCameraSetting
+  - Mlie.SinglePlantTexturePatch
+  - MrHydralisk.SkilledRefueling
+  - MrHydralisk.SkilledSlaughtering
+  - Inoshishi3.SmallVehicleAddons
+  - sarg.smartspeed
+  - dhultgren.smarterconstruction
+  - Mlie.SmarterDeconstructionAndMining
+  - Mlie.SmarterVisitors
+  - weilbyte.snapout
+  - Krelinos.SocialEXPFromTrade
+  - Wemd.SoilContrast
+  - Dubwise.DubsMintMenus
+  - Andromeda.StackGap
+  - Scherub.StonecuttingExtended
+  - balistafreak.StopDropAndRoll
+  - zal.survivaltools
+  - syrchalis.processor.framework
+  - Mlie.SurvivalistsAdditions
+  - MemeGoddess.TDPack
+  - Memegoddess.TDSBugFixes
+  - al9000.tvc
+  - GHXX.TechAdvancing
+  - Memegoddess.ThickArmor
+  - GT.Sam.TilledSoil
+  - Propickelz.TinkerBench
+  - smashphil.dropspot
+  - hobtook.tradeui
+  - TimmyLiang.TradeHelper
+  - Mlie.TurretIdlePosition
+  - marvinkosh.ughyougotme
+  - Gold.UltimateStoryteller
+  - asmallrabbit.UniformGrowZone
+  - Sarg.AlphaPrefabs
+  - trigger.universalblueprints
+  - trigger.universalblueprints.alphapack
+  - alt4s.UniversalTradeHub
+  - Memegoddess.UseBedrolls
+  - Mlie.UseThisInstead
+  - Andromeda.UsefulMarks
+  - OskarPotocki.VanillaVehiclesExpandedUpgrades
+  - tgbm.vve.secondary.weapons
+  - sirvan.MWRetextured
+  - VanillaExpanded.VAPPE
+  - VanillaExpanded.VAEAccessories
+  - VanillaExpanded.VARME
+  - VanillaExpanded.VanillaAspirationsExpanded
+  - VanillaExpanded.VanillaBackstoriesExpanded
+  - VanillaExpanded.BaseGeneration
+  - Neronix17.Retexture.VanillaBeards
+  - VanillaExpanded.VFEPower
+  - VanillaExpanded.VChemfuelE
+  - ferny.vanillaexpandedherobackgrounds
+  - OskarPotocki.VFE.Deserters
+  - OskarPotocki.VFE.Tribals
+  - VanillaExpanded.VFEArt
+  - VanillaExpanded.VFEFarming
+  - VanillaExpanded.VFEMedical
+  - VanillaExpanded.VFEProduction
+  - VanillaExpanded.VFEPropsandDecor
+  - VanillaExpanded.VFECore
+  - VanillaExpanded.VFESpacer
+  - VanillaExpanded.VHE
+  - Neronix17.Retexture.VanillaHair
+  - VanillaExpanded.VNutrientE
+  - vanillaexpanded.outposts
+  - MrHydralisk.VOEDeliveryLogistics
+  - neronix17.hd.pawns
+  - VanillaExpanded.VPersonaWeaponsE
+  - VanillaExpanded.VPE.Hemosage
+  - vanillaquestsexpanded.cryptoforge
+  - vanillaracesexpanded.android
+  - vanillaracesexpanded.archon
+  - vanillaracesexpanded.customicons
+  - vanillaracesexpanded.fungoid
+  - vanillaracesexpanded.genie
+  - vanillaracesexpanded.hussar
+  - VanillaExpanded.VWEC
+  - VanillaExpanded.VWE
+  - VanillaExpanded.VWEHW
+  - VanillaExpanded.VWEL
+  - VanillaExpanded.VWEQ
+  - VanillaExpanded.VWEFT
+  - vanillaracesexpanded.insector
+  - vanillaracesexpanded.lycanthrope
+  - vanillaracesexpanded.phytokin
+  - vanillaracesexpanded.pigskin
+  - vanillaracesexpanded.sanguophage
+  - vanillaracesexpanded.saurid
+  - vanillaracesexpanded.waster
+  - VanillaExpanded.VanillaSocialInteractionsExpanded
+  - VanillaExpanded.VanillaTradingExpanded
+  - VanillaExpanded.VWEG
+  - VanillaExpanded.VWEMS
+  - VanillaExpanded.VWENL
+  - VanillaExpanded.VWETB
+  - Mlie.VariousSpaceShipChunk
+  - NuanKi.LocalFlight
+  - Explorern11.VehiclesWrecksExpanded
+  - Explorern11.VehiclesWrecksExpandedDisassembleforSpareParts
+  - VehiclesWrecksExpanded.Revisited
+  - visibleraidpoints.1trickPwnyta
+  - Xercaine.WallHeater
+  - Xercaine.WallTelevisions
+  - Mersid.WCE2Updated.Core
+  - LotusLand.WeaponUpgrade
+  - bodlosh.WeaponStats
+  - co.uk.epicguru.whatsthatmod
+  - VanillaExpanded.VCEF
+  - LordKuper.WorkOrder
+  - zal.wmbp
+  - m00nl1ght.WorldTechLevel
+  - Owlchemist.GiddyUp
+  - com.yayo.yayoAni.continued
+  - Mlie.YayosBank
+  - Mlie.YayosCaravan
+  - Mlie.YayosCombat3
+  - Spacemoth.YouDriveISleep
+  - Arylice.Rimworld.AutomaticStumpChopping
+  - Better.Plants
+  - CP.Prisoner.Outfit
+  - drilledhead.MyDogsHouse
+  - VanillaExpanded.VanillaTraitsExpanded
+  - dani.moreTraits
+  - FrozenSnowFox.BetterExplorationLoot
+  - Kirby.NoMechanoidsRaids (incompatible version)
+  - calltradeships.cavenaugh.rw
+  - kittahkhan.grazeup
+  - tradingpost.programmerlily.com
+  - TW.Tangs.Retexture.Snowman
+  - Mlie.XNDProfitableWeapons
+  - sbz.NeatStorageFridge
+  - Alaestor.MiscRobots.PlusPlus
+  - JGH.robot
+  - sbz.NeatStorage
+  - JGH.quarry
+  - Shashlichnik.srtsexpanded
+  - JGH.SRTSretexture
+  - sbz.NeatStorageWorkbenchShelf
+  - Thumb.DropAndGo
+  - Hawkwood.FloorsAreAlmostWorthless
+  - seromas.LayeredDestruction.Patches
+  - zal.euglenaframework
+  - zal.euglenaxenotype
+  - bbbbilly.makereinforcedbarrel
+  - Goji.TheSimsTraits
+[Geological Landforms v1.7.11] Map generator context: TileId: 2235, Landforms: CliffAndCoast, BiomeVariants: None, Topology: CliffAndCoast, TopologyDirection: North (F)
+System.NullReferenceException: Object reference not set to an instance of an object
+[Ref BA437FCA]
+  at Cities.Room_Notify_ContainedThingSpawnedOrDespawned.Prefix (Verse.Room __instance, Verse.Thing& th, System.Boolean& ___statsAndRoleDirty) [0x0007c] in <4a07cd2440e941b2ad37d40b7fb322cd>:0 
+Exception while generating thing set: System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+[Ref B4926505]
+ [0x00000] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNextRare () [0x00013] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNext () [0x0004a] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at NoMoreWeaponsBloat.Patch_CheckDownedPawn.Prefix (Verse.Pawn ___pawn) [0x00046] in <1bdac9fe21964571b8792ad72b313142>:0 
+  at Verse.Pawn_HealthTracker.MakeDowned (System.Nullable`1[T] dinfo, Verse.Hediff hediff) [0x0001b] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX SmashPhil.VehicleFramework: Boolean Vehicles.Patch_HealthAndStats:VehiclesCantBeDowned(Pawn ___pawn)
+    - PREFIX Andromeda.NoMoreWeaponsBloat: Boolean NoMoreWeaponsBloat.Patch_CheckDownedPawn:Prefix(Pawn ___pawn)
+    - PREFIX OskarPotocki.VanillaSocialInteractionsExpanded: Void VanillaSocialInteractionsExpanded.MakeDowned_Patch:Prefix(Pawn ___pawn, Nullable`1 dinfo, Hediff hediff)
+    - POSTFIX VFEEmpire.Mod: Void VFEEmpire.HarmonyPatches.Patch_StateChange:Postfix(PawnHealthState ___healthState, Pawn ___pawn)
+    - POSTFIX Rimworld.Alite.EBSG.main: Void EBSGFramework.HarmonyPatches:MakeDownedPostfix(Nullable`1 dinfo, Pawn& ___pawn, Hediff hediff)
+    - POSTFIX GiddyUp: Void GiddyUp.Harmony.Patch_MakeDowned:Postfix(Pawn_HealthTracker __instance)
+  at Verse.Pawn_HealthTracker.CheckForStateChange (System.Nullable`1[T] dinfo, Verse.Hediff hediff) [0x00486] in <46372f5dadbf4af8939e608076251180>:0 
+    - POSTFIX OskarPotocki.VEF: Void VEF.Apparels.Patch_Pawn_HealthTracker+VanillaExpandedFramework_Pawn_HealthTracker_CheckForStateChange_Patch:Postfix(Pawn_HealthTracker __instance, Pawn ___pawn)
+  at Verse.Pawn_HealthTracker.AddHediff (Verse.Hediff hediff, Verse.BodyPartRecord part, System.Nullable`1[T] dinfo, Verse.DamageWorker+DamageResult result) [0x0012a] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX VREAndroidsMod: Boolean VREAndroids.Pawn_HealthTracker_AddHediff_Patch:Prefix(Pawn_HealthTracker __instance, Pawn ___pawn, Hediff& hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - PREFIX SimsTraitsMod: Boolean SimsTraits.Pawn_HealthTracker_AddHediff_Patch:Prefix(Pawn_HealthTracker __instance, Pawn ___pawn, Hediff& hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - PREFIX SmashPhil.VehicleFramework: Boolean Vehicles.Patch_HealthAndStats:VehiclesDontAddHediffs(Pawn ___pawn)
+    - PREFIX OskarPotocki.VanillaPsycastsExpanded: Boolean VanillaPsycastsExpanded.Pawn_HealthTracker_AddHediff_Patch:Prefix(Pawn_HealthTracker __instance, Pawn ___pawn, Hediff hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - POSTFIX vanillaexpanded.achievements: Void AchievementsExpanded.AchievementHarmony:HediffAdded(Hediff hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - POSTFIX Andromeda.NiceHealthTab: Void NiceHealthTab.Patches+Pawn_HealthTracker_AddHediff:Postfix(Pawn_HealthTracker __instance)
+    - POSTFIX legodude17.mvcf: Void MVCF.PatchSets.Trackers.PatchSet_Hediffs:AddHediff_Postfix(Hediff hediff, Pawn_HealthTracker __instance)
+  at yayoCombat.HarmonyPatches.DamageWorker_AddInjury.finalizeAndAddInjury (Verse.Pawn pawn, Verse.Hediff_Injury injury, Verse.DamageInfo damageInfo, Verse.DamageWorker+DamageResult result) [0x00176] in <b602d5f8f28f4fb284f1edac6cf6816c>:0 
+    - TRANSPILER PerformanceOptimizer.Main: IEnumerable`1 PerformanceOptimizer.Optimization_FasterGetCompReplacement:Transpiler(IEnumerable`1 instructions, MethodBase method)
+  at yayoCombat.HarmonyPatches.DamageWorker_AddInjury.finalizeAndAddInjury (Verse.Pawn pawn, System.Single totalDamage, Verse.DamageInfo damageInfo, Verse.DamageWorker+DamageResult result) [0x000cd] in <b602d5f8f28f4fb284f1edac6cf6816c>:0 
+    - TRANSPILER PerformanceOptimizer.Main: IEnumerable`1 PerformanceOptimizer.Optimization_FasterGetCompReplacement:Transpiler(IEnumerable`1 instructions, MethodBase method)
+  at yayoCombat.HarmonyPatches.DamageWorker_AddInjury.Prefix (Verse.DamageWorker_AddInjury __instance, Verse.DamageInfo dinfo, Verse.Pawn pawn, Verse.DamageWorker+DamageResult result) [0x00144] in <b602d5f8f28f4fb284f1edac6cf6816c>:0 
+  at Verse.DamageWorker_AddInjury.ApplyDamageToPart (Verse.DamageInfo dinfo, Verse.Pawn pawn, Verse.DamageWorker+DamageResult result) [0x0003b] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX OskarPotocki.VEF: Void VEF.Storyteller.VanillaExpandedFramework_DamageWorker_AddInjury_ApplyDamageToPart_Patch:Prefix(DamageInfo& dinfo, Pawn pawn, DamageResult result)
+    - PREFIX Mlie.YayosCombat3: Boolean yayoCombat.HarmonyPatches.DamageWorker_AddInjury:Prefix(DamageWorker_AddInjury __instance, DamageInfo dinfo, Pawn pawn, DamageResult result)
+    - PREFIX OskarPotocki.VanillaTraitsExpanded: Void VanillaTraitsExpanded.Patch_ApplyDamageToPart:Prefix(DamageInfo& dinfo, Pawn pawn, DamageResult result)
+  at Verse.DamageWorker_AddInjury.ApplyToPawn (Verse.DamageInfo dinfo, Verse.Pawn pawn) [0x0014a] in <46372f5dadbf4af8939e608076251180>:0 
+    - TRANSPILER OskarPotocki.VEF: IEnumerable`1 VEF.Genes.VanillaExpandedFramework__DamageWorker_AddInjury_ApplyToPawn_Patch:Transpiler(IEnumerable`1 codeInstructions)
+    - POSTFIX fuu.bloodanimations: Void BloodAnimations.DamageWorker_AddInjury_ApplyToPawn:ApplyToPawn(DamageInfo dinfo, Pawn pawn, DamageResult& __result)
+  at Verse.DamageWorker_AddInjury.Apply (Verse.DamageInfo dinfo, Verse.Thing thing) [0x0003c] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX rimworld.hautarche.hautsframework.main: Void HautsFramework.HautsFramework:HautsDamageWorker_AddInjury_ApplyPrefix(DamageInfo& dinfo, Thing thing)
+  at Verse.Thing.TakeDamage (Verse.DamageInfo dinfo) [0x0016a] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX OskarPotocki.VEF: Void VEF.AnimalBehaviours.Patch_TakeDamage:Prefix(Thing __instance, DamageInfo dinfo)
+    - PREFIX Mlie.YayosCombat3: Void yayoCombat.HarmonyPatches.Thing_TakeDamage:Prefix(DamageInfo& dinfo)
+    - PREFIX Rimworld.Alite.EBSG.main: Void EBSGFramework.HarmonyPatches:TakeDamagePrefix(DamageInfo& dinfo, Thing __instance, DamageResult __result)
+    - PREFIX VFETribalsMod: Void VFETribals.Thing_TakeDamage_Patch:Prefix(Thing __instance, DamageInfo& dinfo)
+    - PREFIX SimsTraitsMod: Boolean SimsTraits.Thing_TakeDamage_Patch:Prefix(Thing __instance, DamageInfo& dinfo)
+    - POSTFIX OskarPotocki.VEF: Void VEF.Weapons.VanillaExpandedFramework_Thing_TakeDamage_Patch:Postfix(Thing __instance, DamageInfo dinfo)
+    - POSTFIX com.CaesarV6.DamageMotes.Patch: Void DamageMotes.DamageMotes_Patch:Postfix(DamageInfo dinfo, Thing __instance, DamageResult __result)
+    - POSTFIX Rimworld.Alite.EBSG.main: Void EBSGFramework.HarmonyPatches:TakeDamagePostfix(DamageInfo& dinfo, Thing __instance, DamageResult __result)
+    - POSTFIX OskarPotocki.VanillaTraitsExpanded: Void VanillaTraitsExpanded.TakeDamage_Patch:Postfix()
+    - POSTFIX SimsTraitsMod: Void SimsTraits.Thing_TakeDamage_Patch:Postfix(Thing __instance, DamageInfo& dinfo)
+  at Verse.HealthUtility.DamageUntilDowned (Verse.Pawn p, System.Boolean allowBleedingWounds, Verse.DamageDef damage, Verse.ThingDef sourceDef, Verse.BodyPartGroupDef bodyGroupDef) [0x0020b] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX SmashPhil.VehicleFramework: Boolean Vehicles.Patch_Debug:DebugDamagePawnsInVehicleUntilDowned(Pawn p, Boolean allowBleedingWounds, DamageDef damage, ThingDef sourceDef, BodyPartGroupDef bodyGroupDef)
+  at RimWorld.ThingSetMaker_MapGen_AncientPodContents.GenerateSlave () [0x00098] in <46372f5dadbf4af8939e608076251180>:0 
+  at RimWorld.ThingSetMaker_MapGen_AncientPodContents.Generate (RimWorld.ThingSetMakerParams parms, System.Collections.Generic.List`1[T] outThings) [0x00067] in <46372f5dadbf4af8939e608076251180>:0 
+  at RimWorld.ThingSetMaker.Generate (RimWorld.ThingSetMakerParams parms) [0x00044] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX WorldTechLevel.Filters: Void WorldTechLevel.Patches.Patch_ThingSetMaker:Generate_Prefix(ThingSetMakerParams& parms)
+    - POSTFIX mehni.rimworld.MFI.main: Void MoreFactionInteraction.HarmonyPatches:TraderStocker_OverStockerPostFix(List`1& __result, ThingSetMakerParams parms)
+    - FINALIZER WorldTechLevel.Filters: Void WorldTechLevel.Patches.Patch_ThingSetMaker:Generate_Finalizer()
+Exception while generating thing set: System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+[Ref B4926505] Duplicate stacktrace, see ref for original
+Exception while generating thing set: System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+[Ref 54297641]
+ [0x00000] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNextRare () [0x00013] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNext () [0x0004a] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at NoMoreWeaponsBloat.Patch_CheckDownedPawn.Prefix (Verse.Pawn ___pawn) [0x00046] in <1bdac9fe21964571b8792ad72b313142>:0 
+  at Verse.Pawn_HealthTracker.MakeDowned (System.Nullable`1[T] dinfo, Verse.Hediff hediff) [0x0001b] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX SmashPhil.VehicleFramework: Boolean Vehicles.Patch_HealthAndStats:VehiclesCantBeDowned(Pawn ___pawn)
+    - PREFIX Andromeda.NoMoreWeaponsBloat: Boolean NoMoreWeaponsBloat.Patch_CheckDownedPawn:Prefix(Pawn ___pawn)
+    - PREFIX OskarPotocki.VanillaSocialInteractionsExpanded: Void VanillaSocialInteractionsExpanded.MakeDowned_Patch:Prefix(Pawn ___pawn, Nullable`1 dinfo, Hediff hediff)
+    - POSTFIX VFEEmpire.Mod: Void VFEEmpire.HarmonyPatches.Patch_StateChange:Postfix(PawnHealthState ___healthState, Pawn ___pawn)
+    - POSTFIX Rimworld.Alite.EBSG.main: Void EBSGFramework.HarmonyPatches:MakeDownedPostfix(Nullable`1 dinfo, Pawn& ___pawn, Hediff hediff)
+    - POSTFIX GiddyUp: Void GiddyUp.Harmony.Patch_MakeDowned:Postfix(Pawn_HealthTracker __instance)
+  at Verse.Pawn_HealthTracker.CheckForStateChange (System.Nullable`1[T] dinfo, Verse.Hediff hediff) [0x00486] in <46372f5dadbf4af8939e608076251180>:0 
+    - POSTFIX OskarPotocki.VEF: Void VEF.Apparels.Patch_Pawn_HealthTracker+VanillaExpandedFramework_Pawn_HealthTracker_CheckForStateChange_Patch:Postfix(Pawn_HealthTracker __instance, Pawn ___pawn)
+  at Verse.Pawn_HealthTracker.AddHediff (Verse.Hediff hediff, Verse.BodyPartRecord part, System.Nullable`1[T] dinfo, Verse.DamageWorker+DamageResult result) [0x0012a] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX VREAndroidsMod: Boolean VREAndroids.Pawn_HealthTracker_AddHediff_Patch:Prefix(Pawn_HealthTracker __instance, Pawn ___pawn, Hediff& hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - PREFIX SimsTraitsMod: Boolean SimsTraits.Pawn_HealthTracker_AddHediff_Patch:Prefix(Pawn_HealthTracker __instance, Pawn ___pawn, Hediff& hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - PREFIX SmashPhil.VehicleFramework: Boolean Vehicles.Patch_HealthAndStats:VehiclesDontAddHediffs(Pawn ___pawn)
+    - PREFIX OskarPotocki.VanillaPsycastsExpanded: Boolean VanillaPsycastsExpanded.Pawn_HealthTracker_AddHediff_Patch:Prefix(Pawn_HealthTracker __instance, Pawn ___pawn, Hediff hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - POSTFIX vanillaexpanded.achievements: Void AchievementsExpanded.AchievementHarmony:HediffAdded(Hediff hediff, BodyPartRecord part, Nullable`1 dinfo, DamageResult result)
+    - POSTFIX Andromeda.NiceHealthTab: Void NiceHealthTab.Patches+Pawn_HealthTracker_AddHediff:Postfix(Pawn_HealthTracker __instance)
+    - POSTFIX legodude17.mvcf: Void MVCF.PatchSets.Trackers.PatchSet_Hediffs:AddHediff_Postfix(Hediff hediff, Pawn_HealthTracker __instance)
+  at yayoCombat.HarmonyPatches.DamageWorker_AddInjury.finalizeAndAddInjury (Verse.Pawn pawn, Verse.Hediff_Injury injury, Verse.DamageInfo damageInfo, Verse.DamageWorker+DamageResult result) [0x00176] in <b602d5f8f28f4fb284f1edac6cf6816c>:0 
+    - TRANSPILER PerformanceOptimizer.Main: IEnumerable`1 PerformanceOptimizer.Optimization_FasterGetCompReplacement:Transpiler(IEnumerable`1 instructions, MethodBase method)
+  at yayoCombat.HarmonyPatches.DamageWorker_AddInjury.finalizeAndAddInjury (Verse.Pawn pawn, System.Single totalDamage, Verse.DamageInfo damageInfo, Verse.DamageWorker+DamageResult result) [0x000cd] in <b602d5f8f28f4fb284f1edac6cf6816c>:0 
+    - TRANSPILER PerformanceOptimizer.Main: IEnumerable`1 PerformanceOptimizer.Optimization_FasterGetCompReplacement:Transpiler(IEnumerable`1 instructions, MethodBase method)
+  at yayoCombat.HarmonyPatches.DamageWorker_AddInjury.Prefix (Verse.DamageWorker_AddInjury __instance, Verse.DamageInfo dinfo, Verse.Pawn pawn, Verse.DamageWorker+DamageResult result) [0x00144] in <b602d5f8f28f4fb284f1edac6cf6816c>:0 
+  at Verse.DamageWorker_AddInjury.ApplyDamageToPart (Verse.DamageInfo dinfo, Verse.Pawn pawn, Verse.DamageWorker+DamageResult result) [0x0003b] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX OskarPotocki.VEF: Void VEF.Storyteller.VanillaExpandedFramework_DamageWorker_AddInjury_ApplyDamageToPart_Patch:Prefix(DamageInfo& dinfo, Pawn pawn, DamageResult result)
+    - PREFIX Mlie.YayosCombat3: Boolean yayoCombat.HarmonyPatches.DamageWorker_AddInjury:Prefix(DamageWorker_AddInjury __instance, DamageInfo dinfo, Pawn pawn, DamageResult result)
+    - PREFIX OskarPotocki.VanillaTraitsExpanded: Void VanillaTraitsExpanded.Patch_ApplyDamageToPart:Prefix(DamageInfo& dinfo, Pawn pawn, DamageResult result)
+  at Verse.DamageWorker_AddInjury.ApplyToPawn (Verse.DamageInfo dinfo, Verse.Pawn pawn) [0x0014a] in <46372f5dadbf4af8939e608076251180>:0 
+    - TRANSPILER OskarPotocki.VEF: IEnumerable`1 VEF.Genes.VanillaExpandedFramework__DamageWorker_AddInjury_ApplyToPawn_Patch:Transpiler(IEnumerable`1 codeInstructions)
+    - POSTFIX fuu.bloodanimations: Void BloodAnimations.DamageWorker_AddInjury_ApplyToPawn:ApplyToPawn(DamageInfo dinfo, Pawn pawn, DamageResult& __result)
+  at Verse.DamageWorker_AddInjury.Apply (Verse.DamageInfo dinfo, Verse.Thing thing) [0x0003c] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX rimworld.hautarche.hautsframework.main: Void HautsFramework.HautsFramework:HautsDamageWorker_AddInjury_ApplyPrefix(DamageInfo& dinfo, Thing thing)
+  at Verse.Thing.TakeDamage (Verse.DamageInfo dinfo) [0x0016a] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX OskarPotocki.VEF: Void VEF.AnimalBehaviours.Patch_TakeDamage:Prefix(Thing __instance, DamageInfo dinfo)
+    - PREFIX Mlie.YayosCombat3: Void yayoCombat.HarmonyPatches.Thing_TakeDamage:Prefix(DamageInfo& dinfo)
+    - PREFIX Rimworld.Alite.EBSG.main: Void EBSGFramework.HarmonyPatches:TakeDamagePrefix(DamageInfo& dinfo, Thing __instance, DamageResult __result)
+    - PREFIX VFETribalsMod: Void VFETribals.Thing_TakeDamage_Patch:Prefix(Thing __instance, DamageInfo& dinfo)
+    - PREFIX SimsTraitsMod: Boolean SimsTraits.Thing_TakeDamage_Patch:Prefix(Thing __instance, DamageInfo& dinfo)
+    - POSTFIX OskarPotocki.VEF: Void VEF.Weapons.VanillaExpandedFramework_Thing_TakeDamage_Patch:Postfix(Thing __instance, DamageInfo dinfo)
+    - POSTFIX com.CaesarV6.DamageMotes.Patch: Void DamageMotes.DamageMotes_Patch:Postfix(DamageInfo dinfo, Thing __instance, DamageResult __result)
+    - POSTFIX Rimworld.Alite.EBSG.main: Void EBSGFramework.HarmonyPatches:TakeDamagePostfix(DamageInfo& dinfo, Thing __instance, DamageResult __result)
+    - POSTFIX OskarPotocki.VanillaTraitsExpanded: Void VanillaTraitsExpanded.TakeDamage_Patch:Postfix()
+    - POSTFIX SimsTraitsMod: Void SimsTraits.Thing_TakeDamage_Patch:Postfix(Thing __instance, DamageInfo& dinfo)
+  at Verse.HealthUtility.DamageUntilDowned (Verse.Pawn p, System.Boolean allowBleedingWounds, Verse.DamageDef damage, Verse.ThingDef sourceDef, Verse.BodyPartGroupDef bodyGroupDef) [0x0020b] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX SmashPhil.VehicleFramework: Boolean Vehicles.Patch_Debug:DebugDamagePawnsInVehicleUntilDowned(Pawn p, Boolean allowBleedingWounds, DamageDef damage, ThingDef sourceDef, BodyPartGroupDef bodyGroupDef)
+  at RimWorld.ThingSetMaker_MapGen_AncientPodContents.GenerateIncappedAncient () [0x00098] in <46372f5dadbf4af8939e608076251180>:0 
+  at RimWorld.ThingSetMaker_MapGen_AncientPodContents.Generate (RimWorld.ThingSetMakerParams parms, System.Collections.Generic.List`1[T] outThings) [0x0004d] in <46372f5dadbf4af8939e608076251180>:0 
+  at RimWorld.ThingSetMaker.Generate (RimWorld.ThingSetMakerParams parms) [0x00044] in <46372f5dadbf4af8939e608076251180>:0 
+    - PREFIX WorldTechLevel.Filters: Void WorldTechLevel.Patches.Patch_ThingSetMaker:Generate_Prefix(ThingSetMakerParams& parms)
+    - POSTFIX mehni.rimworld.MFI.main: Void MoreFactionInteraction.HarmonyPatches:TraderStocker_OverStockerPostFix(List`1& __result, ThingSetMakerParams parms)
+    - FINALIZER WorldTechLevel.Filters: Void WorldTechLevel.Patches.Patch_ThingSetMaker:Generate_Finalizer()
+Exception while generating thing set: System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+[Ref B4926505] Duplicate stacktrace, see ref for original
+[Tech Advancing] [Information] Flushing old Research Manager values.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+<color=#00FFFFFF>SOS2: </color>Map-0-PlayerHome<color=#00FF00FF> Recached,</color> Found ships: 0
+ShallowReservoirSeed == 0 Regenerating seeds
+checking editor settings...
+bodysizes genes are active
+[DeviceStandby] all standbyable devices updated
+[DeviceStandby] all standbyable devices updated
+[Tech Advancing] [Information] Flushing old Research Manager values.
+Race Language Database Initialization [START]
+
+
+Generated languages:
+--------------
+[Human]: Nordsky with dialects:
+[Spacer]: Ancient
+--------------
+--------------
+[Human]: Nippesque with dialects:
+[Ultra]: Imperial
+--------------
+--------------
+[Human]: Gothese with dialects:
+[Industrial]: Alel
+[Industrial]: Yvenir
+[Industrial]: Xorish
+[Industrial]: Delish
+[Industrial]: Perish
+[Industrial]: Beruth
+[Industrial]: Yvenianic
+--------------
+--------------
+[Human]: Nippite with dialects:
+[Neolithic]: Varon
+[Neolithic]: Varic
+[Neolithic]: Zelar
+--------------
+--------------
+[Human]: Iberenic with dialects:
+[Ultra]: Deldor
+[Ultra]: Yvenon
+--------------
+--------------
+[Human]: Eskimese with dialects:
+[Spacer]: Estus
+[Spacer]: Fenish
+[Spacer]: Russian
+[Spacer]: Quenan
+[Spacer]: Ithor
+[Spacer]: Toren
+[Spacer]: Uthus
+[Spacer]: Estar
+[Spacer]: Lorul
+[Spacer]: Yvenese
+--------------
+--------------
+[Human]: Scandesque with dialects:
+[Archotech]: Orlet
+--------------
+
+
+Languages by factions:
+[Ancients (Ancients)]: Ancient
+[Ancients (AncientsHostile)]: Ancient
+[The Broken Empire (Empire)]: Imperial
+[Anforhisin (OutlanderCivil)]: Alel
+[Lumoik Alliance (OutlanderRoughPig)]: Yvenir
+[Thz'ke'skit (DV_OutlanderRoughBuzzer)]: Xorish
+[Defilers (Feral)]: Delish
+[Rebellious Ruiners (Corporate_Deserters)]: Perish
+[Pan'Rokba Coalition (VRESaurids_OutlanderRoughSaurid)]: Beruth
+[New Arrivals (PlayerColony)]: Yvenianic
+[The Neisa Kinship (TribeCivil)]: Varon
+[Alliance of Soukil (TribeRoughNeanderthal)]: Varic
+[Thzthaaken Clade (TribeSavageImpid)]: Zelar
+[Clan of the Glory (OutlanderRoughStoneborn)]: Deldor
+[Deserters (VFEE_Deserters)]: Yvenon
+[Barkingen (PirateYttakin)]: Estus
+[Decay Team (PirateWaster)]: Fenish
+[Kowu-Lok (DV_PirateKeshig)]: Russian
+[Task Force Psi (FPC)]: Quenan
+[Confederacy of Tedos (SpacerCivil)]: Ithor
+[Boxxon Group (SpacerRough)]: Toren
+[36th Battalion (Greydale_Defense)]: Uthus
+[Helheim 963rd (Jotun_Interstellar)]: Estar
+[Perseus Sileraioi (Tisiphone_Enterprise)]: Lorul
+[Legal Department Ji Min (YeonHwa_Precision)]: Yvenese
+[Archons (VRE_Archons)]: Orlet
+
+
+Race Language Database Initialization [END]
+QualityBuilder added to orders category.
+[ResearchTree]: Node for Power Factor Setting for RimFridge not found. Was it intentionally hidden or locked?
+[Tech Advancing] [Information] Detected new world. Creating fresh config...
+[Tech Advancing] [Information] Loading config...
+[Tech Advancing] [Information] Value Conditionvalue_A is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'Conditionvalue_A' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value Conditionvalue_B is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'Conditionvalue_B' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value Conditionvalue_B_s is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'Conditionvalue_B_s' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value baseTechlvlCfg is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'baseTechlvlCfg' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxNeedTechColonists is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxNeedTechColonists' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxDisableCostMultiplicatorCap is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxDisableCostMultiplicatorCap' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxMakeHigherResearchesSuperExpensive is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxMakeHigherResearchesSuperExpensive' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxMakeHigherResearchesSuperExpensiveFac is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxMakeHigherResearchesSuperExpensiveFac' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configChangeResearchCostFac is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configChangeResearchCostFac' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configSimpleResearchDiscountFac is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configSimpleResearchDiscountFac' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxIgnoreNonMainTreeTechs is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxIgnoreNonMainTreeTechs' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxIgnoreResearchNeedingTechprints is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxIgnoreResearchNeedingTechprints' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxIgnoreResearchTechlevelUndefined is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxIgnoreResearchTechlevelUndefined' was added to the save file. This message shouldn't appear more than once per value and world.
+[Tech Advancing] [Information] Value configCheckboxDontModifyCostOfUndefinedTLTechs is not present. Using default value.
+[Tech Advancing] [Information] Added new value called 'configCheckboxDontModifyCostOfUndefinedTLTechs' was added to the save file. This message shouldn't appear more than once per value and world.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 16)
+Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 77727.
+Total: 1053.230600 ms (FindLiveObjects: 5.494900 ms CreateObjectMapping: 5.789500 ms MarkObjects: 1041.787900 ms  DeleteObjects: 0.157700 ms)
+
+[LabelsOnFloor] WARNING: No fonts were registered!
+[LabelsOnFloor] No fonts found via GetAllInFolder, trying direct paths...
+There are no wikis loaded.
+[Geological Landforms v1.7.11] Map generator context: TileId: 3277, Landforms: CliffAndCoast, BiomeVariants: None, Topology: CliffAndCoast, TopologyDirection: West (F)
+System.NullReferenceException: Object reference not set to an instance of an object
+[Ref BA437FCA]
+  at Cities.Room_Notify_ContainedThingSpawnedOrDespawned.Prefix (Verse.Room __instance, Verse.Thing& th, System.Boolean& ___statsAndRoleDirty) [0x0007c] in <4a07cd2440e941b2ad37d40b7fb322cd>:0 
+System.NullReferenceException: Object reference not set to an instance of an object
+[Ref BA437FCA] Duplicate stacktrace, see ref for original
+<color=#00FFFFFF>SOS2: </color>Map-1<color=#00FF00FF> Recached,</color> Found ships: 0
+ShallowReservoirSeed == 0 Regenerating seeds
+checking editor settings...
+bodysizes genes are active
+[DeviceStandby] all standbyable devices updated
+[DeviceStandby] all standbyable devices updated
+[PossessionsPlus] RunInheritanceForPawn START: Qingzhi
+[PossessionsPlus] Qingzhi has 0 possessions eligible for inheritance.
+[PossessionsPlus][DEBUG] Deceased: <color=#D09B61FF>Qingzhi</color> Children: 
+Unloading 2 Unused Serialized files (Serialized files now loaded: 16)
+Unloading 24 unused Assets to reduce memory usage. Loaded Objects now: 71402.
+Total: 925.681700 ms (FindLiveObjects: 6.508400 ms CreateObjectMapping: 6.333600 ms MarkObjects: 912.544400 ms  DeleteObjects: 0.294600 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 16)
+Unloading 0 unused Assets to reduce memory usage. Loaded Objects now: 71402.
+Total: 898.726600 ms (FindLiveObjects: 7.098300 ms CreateObjectMapping: 5.534600 ms MarkObjects: 885.967200 ms  DeleteObjects: 0.126100 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 16)
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 1.017900 ms
+checking editor settings...
+bodysizes genes are active
+CharacterEditor v1.6.3 ...done
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 71086.
+Total: 1065.775700 ms (FindLiveObjects: 7.892700 ms CreateObjectMapping: 7.906700 ms MarkObjects: 1049.824700 ms  DeleteObjects: 0.151300 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 16)
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 0.390400 ms
+QualityBuilder added property to '0' things
+Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 71111.
+Total: 751.575500 ms (FindLiveObjects: 4.272700 ms CreateObjectMapping: 4.493600 ms MarkObjects: 742.669300 ms  DeleteObjects: 0.139700 ms)
+
+Loading game from file Evonar (Permadeath) with mods:
+  - brrainz.harmony
+  - Ludeon.RimWorld
+  - Ludeon.RimWorld.Royalty
+  - Ludeon.RimWorld.Ideology
+  - Ludeon.RimWorld.Biotech
+  - vanillaexpanded.backgrounds
+  - UnlimitedHugs.HugsLib
+  - imranfish.xmlextensions
+  - vat.epoeforked
+  - adaptive.storage.framework
+  - OskarPotocki.VanillaFactionsExpanded.Core
+  - VanillaExpanded.VAERoy
+  - SamBucher.ADogSaidAnimalProsthetics2
+  - Mlie.APetitionForProvisions
+  - seekiworksmod.no17
+  - VouLT.BetterPawnControl
+  - brrainz.achtung
+  - addie.gunbladearsenal
+  - UnlimitedHugs.AllowTool
+  - seekiworksmod.no16
+  - SmashPhil.VehicleFramework
+  - OskarPotocki.VanillaVehiclesExpanded
+  - sarg.alphavehiclesneolithic
+  - XMB.AncientMiningIndustry.MO
+  - Inglix.ApparelTaintedOnCorpseRot
+  - khamenman.armorracks
+  - mjcg.AutoAbility
+  - rabiosus.AutoConduit
+  - automatic.autolinks
+  - Scorpio.AutoToolSwitcher
+  - Defi.AutoCutBlight
+  - ben.automaticnightowl
+  - rabiosus.vfautoparking
+  - ben.automaticslaveoutfit
+  - Meltup.BeautifulOutdoors
+  - InertialMage.BeautyStatMod
+  - AdamBucior.BetterElectronics
+  - nephlite.advexplosions
+  - GwinnBleidd.MothballedAndDeadPawns
+  - ganja.BetterLinkableColors
+  - coldcrow.betterorbitaltraders
+  - Aelanna.BetterPyromania
+  - wastelandr.BetterRoads
+  - coldcrow.bettertradableitems
+  - JM.betterTraders
+  - automatic.bionicicons
+  - Fuu.BloodAnimations
+  - Defi.Blueprints.fork
+  - Memegoddess.BuildFromInventory
+  - buildfromstorage.programmerlily.com
+  - Dark.JobInBar
+  - DerekBickley.LTOColonyGroupsFinal
+  - CrashM.ColorCodedMoodBar.11
+  - quiteunhappy.CORPSEPIT
+  - Aoba.Tent
+  - Syrus.CaravanMoodBuff
+  - void.charactereditor
+  - Neronix17.Retexture.CharacterEditor
+  - seekiworksmod.no12
+  - ilyvion.laboratory
+  - ilyvion.colonymanagerredux
+  - tiagocc0.ColorblindMinerals
+  - kikohi.ColoredDeepResources
+  - PeteTimesSix.CompactHediffs
+  - dgacr.corpsetochemfuel
+  - jelly.craftsmanship
+  - DimonSever000.FactionLanguages
+  - CaesarV6.DamageIndicators
+  - Mlie.DefensiveMoats
+  - Merthsoft.DesignatorShapes
+  - det.avaloi
+  - EBSG.Framework
+  - det.brawnum
+  - det.buzzers
+  - det.halffoot
+  - det.keshig
+  - det.stoneborn
+  - det.venators
+  - vanillaexpanded.achievements
+  - spdskatr.projectrimfactory
+  - cedaro.DeviceStandby
+  - gguake.ai.dsfi
+  - Owlchemist.DoorClearance
+  - dracoix.doormat.r12a
+  - com.JimmSlimm.DraftedAI
+  - telardo.DragSelect
+  - Dubwise.DubsPaintShop
+  - avilmask.CommonSense
+  - Dubwise.DubsBreakMod
+  - Dubwise.DubsCentralHeating
+  - dubwise.dubsmintminimap
+  - Dubwise.DubsPerformanceAnalyzer.steam
+  - Dubwise.DubsSkylights
+  - zeracronius.dynamictradeinterface
+  - Ganja.ED.Embrasures
+  - Ghastly.EchoesOfTheRim
+  - EdB.PrepareCarefully
+  - GonDragon.ElectricGrid
+  - Aelanna.Endling
+  - ICC.EOV.FLAK
+  - zylle.ExtraAlerts
+  - Owlchemist.SmartFarming
+  - ilyvion.FarmingHysteresis
+  - bodlosh.FloraTab
+  - seekiworksmod.no18
+  - AOBA.Framework
+  - VanillaExpanded.VFEArchitect
+  - Aoba.Fortress.Industrial
+  - m00nl1ght.GeologicalLandforms
+  - Albion.GoExplore
+  - avilmask.GrazingLands
+  - TheOcean.Grudges
+  - laredson.harvestandhaul
+  - Smuffle.HarvestOrgansPostMortem
+  - jkluch.HaulToStack
+  - kikohi.BetterGroundPenetratingScanner
+  - Adaptive.PrimitiveStorage
+  - VanillaExpanded.VPsycastsE
+  - VanillaExpanded.VPE.Puppeteer
+  - Hautarche.HautsFramework
+  - vanillaracesexpanded.highmate
+  - Hautarche.HautsTraits
+  - Syrus.HMSChoice
+  - IwoRosiak.Holsters
+  - erdelf.MinifyEverything
+  - NotooShabby.HomeMover
+  - Adamas.Hospital
+  - aRandomKiwi.HuntForMe
+  - HaiLuan.IWBB
+  - co.uk.epicguru.ingamewiki
+  - Aoba.Fortress.Industrial.Concrete
+  - Haecriver.InjuredCarry
+  - falconne.LabelsOnFloor
+  - Keshash.LayeredWallDestruction
+  - Krafs.LevelUp
+  - Samael.LivestockTraders
+  - m00nl1ght.UnofficialUpdates.HugsLogPublisher
+  - Jaxe.RimHUD
+  - vanillaexpanded.skills
+  - ratys.madskills
+  - m00nl1ght.MapPreview
+  - Memegoddess.MealsOnWheels
+  - Pribovich.MemorialStele
+  - mario1.3patch.metaldontburn
+  - GSP.MetalsTrader1.6
+  - Mlie.ModManager
+  - Superniquito.ModOptionsSort
+  - Mlie.MoreFactionInteraction
+  - CN.morereasonablemortars
+  - Versengt.MoreTradeShips
+  - MasterPNJ.MultiDoctor
+  - kenzej.multiconstruction
+  - kenzej.multihunter
+  - kenzej.multitending
+  - RadZerp.naturalPaths
+  - Andromeda.NiceBillTab
+  - Taranchuk.PerformanceOptimizer
+  - co.uk.epicguru.meleeanimation
+  - Mlie.ShowMeYourHands
+  - Andromeda.NiceHands
+  - Andromeda.NiceHealthTab
+  - Doug.NoJobAuthors
+  - dvs.NoRandomRelations
+  - Mlie.NoVersionWarning
+  - Andromeda.NoMoreWeaponsBloat
+  - Ogre.OgreStack
+  - LordKuper.Common
+  - LordKuper.OutfitManager
+  - OskarPotocki.VFE.Empire
+  - VanillaExpanded.VTEXE
+  - Neronix17.Outland.Terrain
+  - Andromeda.PackableContainers
+  - Tied.ParkaRetex
+  - llunak.PathfindingAvoidance
+  - Andromeda.PawnQuickInfo
+  - fed1sPlay.PawnTargetFix
+  - Haplo.Miscellaneous.Robots
+  - Mehni.PickUpAndHaul
+  - telardo.PipetteTool
+  - usagirei.pocketsand
+  - cem.PositiveConnections
+  - Side1iner.PossessionsPlus
+  - erdelf.PowerIndicators
+  - co.uk.epicguru.rimforgepoles
+  - Mlie.PredatorHuntAlert
+  - tk421storm.PriorityTreatmentRessurected
+  - VanillaExpanded.VEE
+  - OskarPotocki.VanillaVehiclesExpandedTier3
+  - kentington.saveourship2
+  - avius.locks
+  - Ogliss.TheWhiteCrayon.Quarry
+  - avius.prisonlabor
+  - erdelf.PrisonerRansom
+  - Mlie.PrisonersDontHaveKeys
+  - Aranmaho.PRF.Retexture
+  - DawnsGlow.qualcolor
+  - hatti.qualitybuilder
+  - SirRolin.QuestsGivesGoodwill
+  - Sandy.RPGStyleInventory.avilmask.Revamped
+  - ratys.rtfuse
+  - ratys.rtsolarflareshield
+  - RX97.Medieval.Cart.Cammel
+  - aRandomKiwi.RaidsForMe
+  - Mlie.RailsAndRoadsOfTheRim
+  - Woolstrand.RealRuins
+  - Lucifer.RealisticRooms
+  - Side1iner.RelationshipGenerationPlus
+  - Mlie.RelevantStatsInDescription
+  - Memegoddess.ReplaceStuff
+  - Aelanna.ResearchTabColors
+  - Mlie.ResearchTree
+  - avilmask.ResearchWhatever
+  - Cabbage.RimCities
+  - rimfridge.kv.rw
+  - rupal.rimpymodmanagerdatabase
+  - aRandomKiwi.RimSaves
+  - Dubwise.Rimefeller
+  - rimsenal.EVP
+  - rimsenal.core
+  - rimsenal.hair
+  - rimsenal.security
+  - rimsenal.storyteller
+  - rimsenal.federation
+  - rimsenal.feral
+  - Rimsenal.Spacer
+  - Bonible.rimsenalfactions
+  - rimsenal.Murica
+  - rimsenal.Sophian
+  - rimsenal.Techist
+  - rimsenal.Urb
+  - Rimsenal.Harana
+  - River.Tribal.Shoes
+  - Mlie.RoadsOfTheRim
+  - Jaxe.Bubbles
+  - telardo.RomanceOnTheRim
+  - roolo.RunAndGun.kotobike
+  - MemeGoddess.RunAndGun
+  - nimrag.scenariosearchbar
+  - zal.sensibleaiming
+  - BP.ShowBuildableMaterialCount
+  - Mlie.ShowModUpdates
+  - Stokes.simplehoodcape
+  - Atlas.SimpleFX.Vapor.Revaporized
+  - ray1203.SimpleCameraSetting
+  - Mlie.SinglePlantTexturePatch
+  - MrHydralisk.SkilledRefueling
+  - MrHydralisk.SkilledSlaughtering
+  - Inoshishi3.SmallVehicleAddons
+  - sarg.smartspeed
+  - dhultgren.smarterconstruction
+  - Mlie.SmarterDeconstructionAndMining
+  - Mlie.SmarterVisitors
+  - weilbyte.snapout
+  - Krelinos.SocialEXPFromTrade
+  - Wemd.SoilContrast
+  - Dubwise.DubsMintMenus
+  - Andromeda.StackGap
+  - Scherub.StonecuttingExtended
+  - balistafreak.StopDropAndRoll
+  - zal.survivaltools
+  - syrchalis.processor.framework
+  - Mlie.SurvivalistsAdditions
+  - MemeGoddess.TDPack
+  - Memegoddess.TDSBugFixes
+  - al9000.tvc
+  - GHXX.TechAdvancing
+  - Memegoddess.ThickArmor
+  - GT.Sam.TilledSoil
+  - Propickelz.TinkerBench
+  - smashphil.dropspot
+  - hobtook.tradeui
+  - TimmyLiang.TradeHelper
+  - Mlie.TurretIdlePosition
+  - marvinkosh.ughyougotme
+  - Gold.UltimateStoryteller
+  - asmallrabbit.UniformGrowZone
+  - Sarg.AlphaPrefabs
+  - trigger.universalblueprints
+  - trigger.universalblueprints.alphapack
+  - alt4s.UniversalTradeHub
+  - Memegoddess.UseBedrolls
+  - Mlie.UseThisInstead
+  - Andromeda.UsefulMarks
+  - OskarPotocki.VanillaVehiclesExpandedUpgrades
+  - tgbm.vve.secondary.weapons
+  - sirvan.MWRetextured
+  - VanillaExpanded.VAPPE
+  - VanillaExpanded.VAEAccessories
+  - VanillaExpanded.VARME
+  - VanillaExpanded.VanillaAspirationsExpanded
+  - VanillaExpanded.VanillaBackstoriesExpanded
+  - VanillaExpanded.BaseGeneration
+  - Neronix17.Retexture.VanillaBeards
+  - VanillaExpanded.VFEPower
+  - VanillaExpanded.VChemfuelE
+  - ferny.vanillaexpandedherobackgrounds
+  - OskarPotocki.VFE.Deserters
+  - OskarPotocki.VFE.Tribals
+  - VanillaExpanded.VFEArt
+  - VanillaExpanded.VFEFarming
+  - VanillaExpanded.VFEMedical
+  - VanillaExpanded.VFEProduction
+  - VanillaExpanded.VFEPropsandDecor
+  - VanillaExpanded.VFECore
+  - VanillaExpanded.VFESpacer
+  - VanillaExpanded.VHE
+  - Neronix17.Retexture.VanillaHair
+  - VanillaExpanded.VNutrientE
+  - vanillaexpanded.outposts
+  - MrHydralisk.VOEDeliveryLogistics
+  - neronix17.hd.pawns
+  - VanillaExpanded.VPersonaWeaponsE
+  - VanillaExpanded.VPE.Hemosage
+  - vanillaquestsexpanded.cryptoforge
+  - vanillaracesexpanded.android
+  - vanillaracesexpanded.archon
+  - vanillaracesexpanded.customicons
+  - vanillaracesexpanded.fungoid
+  - vanillaracesexpanded.genie
+  - vanillaracesexpanded.hussar
+  - VanillaExpanded.VWEC
+  - VanillaExpanded.VWE
+  - VanillaExpanded.VWEHW
+  - VanillaExpanded.VWEL
+  - VanillaExpanded.VWEQ
+  - VanillaExpanded.VWEFT
+  - vanillaracesexpanded.insector
+  - vanillaracesexpanded.lycanthrope
+  - vanillaracesexpanded.phytokin
+  - vanillaracesexpanded.pigskin
+  - vanillaracesexpanded.sanguophage
+  - vanillaracesexpanded.saurid
+  - vanillaracesexpanded.waster
+  - VanillaExpanded.VanillaSocialInteractionsExpanded
+  - VanillaExpanded.VanillaTradingExpanded
+  - VanillaExpanded.VWEG
+  - VanillaExpanded.VWEMS
+  - VanillaExpanded.VWENL
+  - VanillaExpanded.VWETB
+  - Mlie.VariousSpaceShipChunk
+  - NuanKi.LocalFlight
+  - Explorern11.VehiclesWrecksExpanded
+  - Explorern11.VehiclesWrecksExpandedDisassembleforSpareParts
+  - VehiclesWrecksExpanded.Revisited
+  - visibleraidpoints.1trickPwnyta
+  - Xercaine.WallHeater
+  - Xercaine.WallTelevisions
+  - Mersid.WCE2Updated.Core
+  - LotusLand.WeaponUpgrade
+  - bodlosh.WeaponStats
+  - co.uk.epicguru.whatsthatmod
+  - VanillaExpanded.VCEF
+  - LordKuper.WorkOrder
+  - zal.wmbp
+  - m00nl1ght.WorldTechLevel
+  - Owlchemist.GiddyUp
+  - com.yayo.yayoAni.continued
+  - Mlie.YayosBank
+  - Mlie.YayosCaravan
+  - Mlie.YayosCombat3
+  - Spacemoth.YouDriveISleep
+  - Arylice.Rimworld.AutomaticStumpChopping
+  - Better.Plants
+  - CP.Prisoner.Outfit
+  - drilledhead.MyDogsHouse
+  - VanillaExpanded.VanillaTraitsExpanded
+  - dani.moreTraits
+  - FrozenSnowFox.BetterExplorationLoot
+  - Kirby.NoMechanoidsRaids (incompatible version)
+  - calltradeships.cavenaugh.rw
+  - kittahkhan.grazeup
+  - tradingpost.programmerlily.com
+  - TW.Tangs.Retexture.Snowman
+  - Mlie.XNDProfitableWeapons
+  - sbz.NeatStorageFridge
+  - Alaestor.MiscRobots.PlusPlus
+  - JGH.robot
+  - sbz.NeatStorage
+  - JGH.quarry
+  - Shashlichnik.srtsexpanded
+  - JGH.SRTSretexture
+  - sbz.NeatStorageWorkbenchShelf
+  - Thumb.DropAndGo
+  - Hawkwood.FloorsAreAlmostWorthless
+  - seromas.LayeredDestruction.Patches
+  - zal.euglenaframework
+  - zal.euglenaxenotype
+  - bbbbilly.makereinforcedbarrel
+  - Goji.TheSimsTraits
+[WorldTechLevel v1.1.6] Current world tech level is Unrestricted.
+[WorldTechLevel v1.1.6] Player faction tech level from scenario is Industrial.
+[Tech Advancing] [Information] Loading finished.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+Cannot register VanillaTradingExpanded.Company VanillaTradingExpanded.Company, (id=Company_29 in loaded object directory. Id already used by VanillaTradingExpanded.Company VanillaTradingExpanded.Company.
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: null->Granite curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: null->MineableUranium curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: null->MineableUranium curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: null->MineableUranium curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Milly->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: null->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Milly->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Milly->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Milly->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: Milly->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->Sandbags curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedImpact: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=BattleLogEntry_RangedFire: Kin'doerk->null curPathRelToParent=
+Could not resolve reference to object with loadID Lord_445 of type Verse.AI.Group.Lord. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=VEF.Storyteller.RaidGroup curPathRelToParent=/lords
+Could not resolve reference to object with loadID Faction_85 of type RimWorld.Faction. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=VEF.Storyteller.RaidGroup curPathRelToParent=
+Could not resolve reference to object with loadID Thing_Human1305622 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=VanillaRacesExpandedHighmate.GameComponent_PawnListsSaver curPathRelToParent=/distressedTraitPawns_backup
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=AM.PawnData.PawnMeleeData curPathRelToParent=
+Null key while loading dictionary of Verse.Pawn and System.Int32. label=lastRoyalGossipTick
+Null key while loading dictionary of Verse.Pawn and System.Int32. label=lastRoyalGossipTick
+Null key while loading dictionary of Verse.Pawn and System.Int32. label=lastRoyalGossipTick
+Null key while loading dictionary of Verse.Pawn and System.Int32. label=lastRoyalGossipTick
+Null key while loading dictionary of Verse.Pawn and System.Int32. label=lastRoyalGossipTick
+Null key while loading dictionary of Verse.Pawn and System.Int32. label=lastRoyalGossipTick
+[Tech Advancing] [Information] Loading finished.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+Could not resolve reference to object with loadID Thing_Human1305390 of type Verse.Pawn. Was it compressed away, destroyed, had no ID number, or not saved/loaded right? curParent=GiddyUp.ExtendedPawnData curPathRelToParent=
+Not all loadIDs which were read were consumed.
+Singles:
+  Thing_SRTSMkII1198425 of type Verse.Thing. pathRelToParent=/item/thing, parent=-1000x-1000(0)
+Lists:
+  List with 1 elements. pathRelToParent=/corpses, parent=CorpsePit70343
+  List with 1 elements. pathRelToParent=/corpses, parent=CorpsePit871503
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9]
+  at RimWorld.Pawn_TrainingTracker.CanAssignToTrain (RimWorld.TrainableDef td, Verse.ThingDef pawnDef, System.Boolean& visible, Verse.Pawn pawn) [0x0018d] in <46372f5dadbf4af8939e608076251180>:0 
+  at RimWorld.Pawn_TrainingTracker.CanAssignToTrain (RimWorld.TrainableDef td, System.Boolean& visible) [0x00000] in <46372f5dadbf4af8939e608076251180>:0 
+  at RimWorld.Pawn_TrainingTracker.CanAssignToTrain (RimWorld.TrainableDef td) [0x00000] in <46372f5dadbf4af8939e608076251180>:0 
+  at Verse.BackCompatibility.PawnTrainingTrackerPostLoadInit (RimWorld.Pawn_TrainingTracker tracker, Verse.DefMap`2[RimWorld.TrainableDef,System.Boolean]& wantedTrainables, Verse.DefMap`2[RimWorld.TrainableDef,System.Int32]& steps, Verse.DefMap`2[RimWorld.TrainableDef,System.Boolean]& learned) [0x00082] in <46372f5dadbf4af8939e608076251180>:0 
+  at RimWorld.Pawn_TrainingTracker.ExposeData () [0x0006a] in <46372f5dadbf4af8939e608076251180>:0 
+  at Verse.PostLoadIniter.DoAllPostLoadInits () [0x00032] in <46372f5dadbf4af8939e608076251180>:0 
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+Could not do PostLoadInit on RimWorld.Pawn_TrainingTracker: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 69E22AB9] Duplicate stacktrace, see ref for original
+[Tech Advancing] [Information] Loading finished.
+[Tech Advancing] [Information] Flushing old Research Manager values.
+<color=#66ffb5>[MeleeAnim]</color> Loaded 0 animation renderers on map Map-0-PlayerHome
+[CorpsePit] Loading CORPSEPIT mod v1.6 configuration
+[CorpsePit] Loading CORPSEPIT mod v1.6 configuration
+Unable to trigger event for card validation. To avoid further errors Sticks And Stones has been automatically unlocked.
+
+Exception=Object reference not set to an instance of an object
+Unable to trigger event for card validation. To avoid further errors Out of the Dark Ages has been automatically unlocked.
+
+Exception=Object reference not set to an instance of an object
+<color=#00FFFFFF>SOS2: </color>Map-0-PlayerHome<color=#00FF00FF> Recached,</color> Found ships: 0
+checking editor settings...
+bodysizes genes are active
+[DeviceStandby] all standbyable devices updated
+[DeviceStandby] all standbyable devices updated
+[Yayo's Animation] GC : animation data count [32 -> 0]
+[Tech Advancing] [Information] Detected existing world. Loading existing config...
+[Tech Advancing] [Information] Loading config...
+World pawn mothball run complete
+[ShowModUpdates]: Last save writetime, 1/9/2026 12:21:41 PM
+Unloading 0 Unused Serialized files (Serialized files now loaded: 16)
+[ShowModUpdates]: Found 2 mod-updates since save was made at 1/9/2026 12:21 PM
+No Version Warning
+Euglena Framework (Continued)
+Unloading 29 unused Assets to reduce memory usage. Loaded Objects now: 79017.
+Total: 915.227600 ms (FindLiveObjects: 4.770300 ms CreateObjectMapping: 5.061700 ms MarkObjects: 905.173900 ms  DeleteObjects: 0.221300 ms)
+
+[AllowTool] Adjusted work type priority of FinishingOff for pawns:
+Hannibal:4->3, Can:4->3, Bud:4->3, Shortie:1->3, Kaylena:4->3, Cavebeard:4->3, Schu:1->3, Ogre:0->3, Milly:0->3, Kin'doerk:0->3
+Wrote screenshot C:\Users\prank\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\RimSaves\Previews\Evonar (Permadeath).dat of size 216231
+[HarvestAndHaul] BFI detected. Enabling construction compatibility.
+[Geological Landforms v1.7.11] Map generator context: TileId: 20734, Landforms: None, BiomeVariants: None, Topology: Inland, TopologyDirection: North (F)
